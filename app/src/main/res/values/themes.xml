@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GameTurbo" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/obsidian_bg</item>
+    </style>
+    <color name="obsidian_bg">#0B0E14</color>
+</resources>

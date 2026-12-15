@@ -1,11 +1,10 @@
-<div align="center">
+# Game Turbo
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Android gaming hub, real-time hardware telemetry cockpit, per-game focus & audio profile launcher, and reflex/touch sampling lab built with Kotlin, Jetpack Compose, Material 3, and DataStore.
 
-  <h1>Built with AI Studio</h2>
+## Core Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- **Turbo Game Dock (`Space`)**: Scans launchable apps via `<queries>` (Play-policy compliant), lets users pin games/apps, configure per-game Focus DND and media audio profiles, and launch with one tap.
+- **Hardware Telemetry (`Telemetry`)**: Live Android RAM (`ActivityManager`), battery & thermal status (`BatteryManager`, `PowerManager`), storage (`StatFs`), display refresh rate & live `Choreographer` FPS, network capabilities, and on-demand TCP RTT ping probe.
+- **Profiles & Controls (`Tuning`)**: Real Do Not Disturb access/toggle (`NotificationManager`), system media volume control (`AudioManager`), screen keep-awake & brightness override, and global performance presets.
+- **Reflex & Touch Arena (`Arena`)**: Precision nanosecond reaction timer and multi-touch sampling rate visualizer.
